@@ -1,0 +1,86 @@
+import { Globe, Mail, MapPin } from "lucide-react";
+
+const InstagramIcon = ({ className }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+  </svg>
+);
+
+const YoutubeIcon = ({ className }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+    <path d="m10 15 5-3-5-3z" />
+  </svg>
+);
+
+const Footer = () => {
+  return (
+    <footer className="bg-obsidian-900 border-t border-white/10 pt-16 pb-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-10 md:mb-12">
+
+          {/* Brand & Intro */}
+          <div>
+            <h3 className="font-display font-bold text-xl md:text-2xl tracking-wider text-white mb-4">
+              RIWAYAT <span className="text-gold-500 mx-1">×</span> JAZBAAT
+            </h3>
+            <p className="text-gray-400 font-light text-sm md:text-base leading-relaxed mb-6">
+              A Celebration of Stories, Cinema & Unfiltered Performance. The official cultural showcase and competition portal by Jazbaat, The Dramatics Society of IIITDM Jabalpur.
+            </p>
+            <div className="flex gap-3 md:gap-4">
+              <a href="https://www.instagram.com/jazbaat_dc/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-gold-500 hover:border-gold-500/50 transition-colors">
+                <InstagramIcon className="w-4 h-4 md:w-5 md:h-5" />
+              </a>
+              <a href="https://www.youtube.com/@jazbaatiiitdmj" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-gold-500 hover:border-gold-500/50 transition-colors">
+                <YoutubeIcon className="w-4 h-4 md:w-5 md:h-5" />
+              </a>
+              <a href="#" className="w-8 h-8 md:w-10 md:h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-gold-500 hover:border-gold-500/50 transition-colors">
+                <Globe className="w-4 h-4 md:w-5 md:h-5" />
+              </a>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="font-display font-bold text-white mb-6 uppercase tracking-widest text-sm">Stages</h4>
+            <ul className="space-y-4">
+              <li><a href="#nukkad" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Nukkad Natak</a></li>
+              <li><a href="#filmy" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Filmy Night</a></li>
+              <li><a href="#monoact" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Monoact</a></li>
+            </ul>
+          </div>
+
+          {/* Contact */}
+          <div>
+            <h4 className="font-display font-bold text-white mb-6 uppercase tracking-widest text-sm">Contact Us</h4>
+            <ul className="space-y-4">
+              <li className="flex items-center gap-3 text-gray-400 font-light">
+                <MapPin className="w-5 h-5 text-gold-500" />
+                IIITDM Jabalpur Campus, Dumna
+              </li>
+              <li className="flex items-center gap-3 text-gray-400 font-light">
+                <Mail className="w-5 h-5 text-gold-500" />
+                jazbaat@iiitdmj.ac.in
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="text-gray-500 text-sm font-light text-center md:text-left">
+            &copy; {new Date().getFullYear()} Jazbaat, IIITDM Jabalpur. All rights reserved.
+          </p>
+          <p className="text-gray-500 text-sm font-light text-center md:text-right">
+            Designed & Developed by Jazbaat
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;

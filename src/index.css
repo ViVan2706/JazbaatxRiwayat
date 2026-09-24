@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    @apply bg-obsidian-900 text-gray-100 font-body antialiased;
+    overflow-x: hidden;
+    cursor: url('/cursor.png'), auto;
+  }
+
+  a,
+  button,
+  [role="button"],
+  .cursor-pointer {
+    cursor: url('/cursor.png'), pointer !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(234, 179, 8, 0.3);
+  }
+
+  .text-shadow-red {
+    text-shadow: 0 0 20px rgba(220, 38, 38, 0.4);
+  }
+
+  .glass-card {
+    @apply bg-obsidian-800/60 backdrop-blur-md border border-white/5;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .dot-grid-yellow {
+    background-image: radial-gradient(rgba(234, 179, 8, 0.25) 3px, transparent 3px);
+    background-size: 20px 20px;
+  }
+
+  .dot-grid-red {
+    background-image: radial-gradient(rgba(220, 38, 38, 0.25) 3px, transparent 3px);
+    background-size: 20px 20px;
+  }
+
+  .animate-grid-down {
+    animation: grid-down 6s linear infinite;
+  }
+
+  .animate-grid-up {
+    animation: grid-up 6s linear infinite;
+  }
+}
+
+@keyframes grid-down {
+  0% {
+    background-position: 0px 0px;
+  }
+
+  100% {
+    background-position: 0px 20px;
+  }
+}
+
+@keyframes grid-up {
+  0% {
+    background-position: 0px 0px;
+  }
+
+  100% {
+    background-position: 0px -20px;
+  }
+}
