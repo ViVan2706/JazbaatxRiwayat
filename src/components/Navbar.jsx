@@ -19,7 +19,7 @@ const Navbar = () => {
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "Events", href: "/events" },
-    { name: "Gallery", href: "/gallery" },
+    // { name: "Gallery", href: "/gallery" },
   ];
 
   // Close mobile menu on route change
@@ -84,26 +84,28 @@ const Navbar = () => {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ y: "-100%" }}
-            animate={{ y: 0 }}
-            exit={{ y: "-100%" }}
-            transition={{ type: "tween", duration: 0.5, ease: "easeInOut" }}
-            className="fixed inset-0 bg-obsidian-900 z-40 flex flex-col items-center justify-center gap-8"
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.2 }}
+            className="absolute top-full left-0 w-full bg-obsidian-900/95 backdrop-blur-md border-b border-white/10 z-40 p-4 shadow-xl"
           >
-            {navLinks.map((link) => (
-              <Link
-                key={link.name}
-                to={link.href}
-                className={`text-3xl font-display font-bold transition-colors ${
-                  location.pathname === link.href ? "text-gold-500" : "text-white hover:text-gold-500"
-                }`}
-              >
-                {link.name}
-              </Link>
-            ))}
+            <div className="grid grid-cols-2 gap-4 mb-4">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.name}
+                  to={link.href}
+                  className={`text-center py-3 rounded-lg text-lg font-display font-bold transition-colors bg-white/5 ${
+                    location.pathname === link.href ? "text-gold-500 bg-gold-500/10" : "text-white hover:text-gold-500 hover:bg-white/10"
+                  }`}
+                >
+                  {link.name}
+                </Link>
+              ))}
+            </div>
             <Link 
               to="/register"
-              className="mt-4 bg-gold-600 text-obsidian-900 font-bold px-8 py-4 rounded-full text-xl"
+              className="block w-full text-center bg-gold-600 text-obsidian-900 font-bold px-8 py-3 rounded-lg text-lg uppercase tracking-wider shadow-[0_0_15px_rgba(234,179,8,0.3)]"
             >
               Register Now
             </Link>

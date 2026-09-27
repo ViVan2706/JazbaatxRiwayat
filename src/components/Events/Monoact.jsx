@@ -27,9 +27,9 @@ const Monoact = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-4xl md:text-7xl font-display font-black text-white mb-4 uppercase tracking-widest drop-shadow-2xl"
+            className="text-4xl md:text-6xl font-display font-black text-white mb-4 uppercase tracking-widest drop-shadow-2xl text-center"
           >
-            Monoact
+            Monoact Competition
           </motion.h2>
           
           <motion.p 
@@ -97,7 +97,7 @@ const Monoact = () => {
                 }`}
               >
                 {REGISTRATION_STATUS.isOpen ? (
-                  <>Register for Monoact <ExternalLink className="w-5 h-5" /></>
+                  <>Register for Monoact Competition <ExternalLink className="w-5 h-5" /></>
                 ) : (
                   REGISTRATION_STATUS.message
                 )}

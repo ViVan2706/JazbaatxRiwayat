@@ -1,4 +1,5 @@
-import { Globe, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const InstagramIcon = ({ className }) => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -36,9 +37,6 @@ const Footer = () => {
               <a href="https://www.youtube.com/@jazbaatiiitdmj" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-gold-500 hover:border-gold-500/50 transition-colors">
                 <YoutubeIcon className="w-4 h-4 md:w-5 md:h-5" />
               </a>
-              <a href="#" className="w-8 h-8 md:w-10 md:h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-gold-500 hover:border-gold-500/50 transition-colors">
-                <Globe className="w-4 h-4 md:w-5 md:h-5" />
-              </a>
             </div>
           </div>
 
@@ -46,9 +44,9 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-bold text-white mb-6 uppercase tracking-widest text-sm">Stages</h4>
             <ul className="space-y-4">
-              <li><a href="#nukkad" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Nukkad Natak</a></li>
-              <li><a href="#filmy" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Filmy Night</a></li>
-              <li><a href="#monoact" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Monoact</a></li>
+              <li><Link to="/events/filmy-night/got-talent" className="text-gray-400 hover:text-gold-500 transition-colors font-light">IIIT's Got Talent</Link></li>
+              <li><Link to="/events/filmy-night/bollywood-cosplay" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Bollywood Cosplay</Link></li>
+              <li><Link to="/events/monoact" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Monoact Competition</Link></li>
             </ul>
           </div>
 
@@ -57,12 +55,19 @@ const Footer = () => {
             <h4 className="font-display font-bold text-white mb-6 uppercase tracking-widest text-sm">Contact Us</h4>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-gray-400 font-light">
-                <MapPin className="w-5 h-5 text-gold-500" />
-                IIITDM Jabalpur Campus, Dumna
+                <MapPin className="w-5 h-5 text-gold-500 shrink-0" />
+                <span>IIITDM Jabalpur Campus, Dumna</span>
               </li>
               <li className="flex items-center gap-3 text-gray-400 font-light">
-                <Mail className="w-5 h-5 text-gold-500" />
-                jazbaat@iiitdmj.ac.in
+                <Mail className="w-5 h-5 text-gold-500 shrink-0" />
+                <a href="mailto:jazbaat@iiitdmj.ac.in" className="hover:text-gold-500 transition-colors">jazbaat@iiitdmj.ac.in</a>
+              </li>
+              <li className="flex items-start gap-3 text-gray-400 font-light pt-2">
+                <Phone className="w-5 h-5 text-gold-500 shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-2">
+                  <span>Vivan R V: <a href="tel:9962227066" className="hover:text-gold-500 transition-colors">9962227066</a></span>
+                  <span>Tanisha Tikadar: <a href="tel:9650140033" className="hover:text-gold-500 transition-colors">96501 40033</a></span>
+                </div>
               </li>
             </ul>
           </div>

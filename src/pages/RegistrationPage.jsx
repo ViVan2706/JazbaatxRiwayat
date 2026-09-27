@@ -176,7 +176,7 @@ const RegistrationPage = () => {
                 }`}
               >
                 {REGISTRATION_STATUS.isOpen ? (
-                  <>Register for Monoact <ExternalLink className="w-4 h-4 md:w-5 md:h-5" /></>
+                  <>Register for Monoact Competition <ExternalLink className="w-4 h-4 md:w-5 md:h-5" /></>
                 ) : (
                   REGISTRATION_STATUS.message
                 )}
