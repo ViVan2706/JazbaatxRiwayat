@@ -205,7 +205,7 @@ const Monoact = () => {
               <ul className="space-y-3">
                 <li className="flex items-start gap-3 text-gray-300 text-sm md:text-base">
                   <span className="text-blue-500 font-bold">•</span>
-                  <span>Max time limit: 7 mins (Min age: 12 yrs)</span>
+                  <span>Max time limit: 6 mins (Min age: 12 yrs)</span>
                 </li>
                 <li className="flex items-start gap-3 text-gray-300 text-sm md:text-base">
                   <span className="text-blue-500 font-bold">•</span>
