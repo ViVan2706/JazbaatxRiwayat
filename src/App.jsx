@@ -13,7 +13,7 @@ import GalleryPage from './pages/GalleryPage';
 import NukkadNatakPage from './pages/events/NukkadNatakPage';
 import FilmyNightHub from './pages/events/FilmyNightHub';
 import GotTalentPage from './pages/events/GotTalentPage';
-import BollywoodCosplayPage from './pages/events/BollywoodCosplayPage';
+import FilmyCosplayPage from './pages/events/FilmyCosplayPage';
 import MonoactPage from './pages/events/MonoactPage';
 import RegistrationPage from './pages/RegistrationPage';
 
@@ -37,7 +37,7 @@ function App() {
             </a>
 
             <a href={FORM_LINKS.cosplay} target="_blank" rel="noopener noreferrer" className="block w-full bg-white/5 hover:bg-white/10 border border-white/10 p-4 rounded-xl transition-all flex flex-col md:flex-row items-center justify-between">
-              <h3 className="text-xl font-bold text-gold-400 mb-2 md:mb-0">Bollywood Cosplay</h3>
+              <h3 className="text-xl font-bold text-gold-400 mb-2 md:mb-0">Filmy Cosplay</h3>
               <span className="inline-block bg-gold-600 text-obsidian-900 font-bold px-6 py-2 rounded-full text-sm">Register Here</span>
             </a>
 
@@ -64,7 +64,7 @@ function App() {
           <Route path="/events/nukkad-natak" element={<NukkadNatakPage />} />
           <Route path="/events/filmy-night" element={<FilmyNightHub />} />
           <Route path="/events/filmy-night/got-talent" element={<GotTalentPage />} />
-          <Route path="/events/filmy-night/bollywood-cosplay" element={<BollywoodCosplayPage />} />
+          <Route path="/events/filmy-night/filmy-cosplay" element={<FilmyCosplayPage />} />
           <Route path="/events/monoact" element={<MonoactPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
         </Routes>

@@ -24,9 +24,15 @@ const Footer = () => {
 
           {/* Brand & Intro */}
           <div>
-            <h3 className="font-display font-bold text-xl md:text-2xl tracking-wider text-white mb-4">
-              RIWAYAT <span className="text-gold-500 mx-1">×</span> JAZBAAT
-            </h3>
+            <div className="flex items-center mb-4">
+              <div className="flex flex-col items-center">
+                <span className="font-display font-bold text-xl md:text-2xl tracking-wider text-white leading-none">RIWAYAT</span>
+                <span className="text-[7px] md:text-[9px] text-gray-400 font-light tracking-[0.15em] leading-none mt-1 w-full text-center whitespace-nowrap">THE SANSKRITI OF</span>
+                <span className="text-[7px] md:text-[9px] text-gray-400 font-light tracking-[0.15em] leading-none mt-0.5 w-full text-center whitespace-nowrap">IIITDMJ</span>
+              </div>
+              <span className="text-gold-500 mx-2 font-display font-bold text-xl md:text-2xl">×</span>
+              <span className="font-display font-bold text-xl md:text-2xl tracking-wider text-white leading-none">JAZBAAT</span>
+            </div>
             <p className="text-gray-400 font-light text-sm md:text-base leading-relaxed mb-6">
               A Celebration of Stories, Cinema & Unfiltered Performance. The official cultural showcase and competition portal by Jazbaat, The Dramatics Society of IIITDM Jabalpur.
             </p>
@@ -45,7 +51,7 @@ const Footer = () => {
             <h4 className="font-display font-bold text-white mb-6 uppercase tracking-widest text-sm">Stages</h4>
             <ul className="space-y-4">
               <li><Link to="/events/filmy-night/got-talent" className="text-gray-400 hover:text-gold-500 transition-colors font-light">IIIT's Got Talent</Link></li>
-              <li><Link to="/events/filmy-night/bollywood-cosplay" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Bollywood Cosplay</Link></li>
+              <li><Link to="/events/filmy-night/filmy-cosplay" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Filmy Cosplay</Link></li>
               <li><Link to="/events/monoact" className="text-gray-400 hover:text-gold-500 transition-colors font-light">Monoact Competition</Link></li>
             </ul>
           </div>

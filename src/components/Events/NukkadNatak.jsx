@@ -74,24 +74,28 @@ const NukkadNatak = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-sm font-bold tracking-[0.3em] text-crimson-500 uppercase mb-2 flex items-center gap-2">
-                <Megaphone className="w-5 h-5" />
-                Annual Showcase
-              </h2>
-              <p className="text-gray-300 text-sm font-bold tracking-widest uppercase mb-4">
-                8th October, 5:00 PM
-              </p>
-              <h3 className="text-4xl md:text-6xl font-display font-black text-white mb-6 uppercase tracking-tighter">
+              <h3 className="text-4xl md:text-6xl font-display font-black text-white mb-4 uppercase tracking-tighter">
                 Nukkad Natak
                 <span className="block text-2xl md:text-4xl text-gray-400 font-light mt-2 capitalize tracking-normal">
                   "Sahi Aur Galat"
                 </span>
               </h3>
+              
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-6">
+                <h2 className="text-sm font-bold tracking-[0.3em] text-crimson-500 uppercase flex items-center gap-2">
+                  <Megaphone className="w-5 h-5" />
+                  Annual Showcase
+                </h2>
+                <div className="hidden sm:block w-1 h-1 rounded-full bg-gray-500" />
+                <p className="text-gray-300 text-sm font-bold tracking-widest uppercase">
+                  8th October, 5:00 PM
+                </p>
+              </div>
 
               <div className="w-20 h-1 bg-crimson-600 mb-8" />
 
               <p className="text-gray-300 text-base md:text-lg font-light leading-relaxed mb-6">
-                A powerful exploration of morality in the modern world. Our street theatre production dives deep into the gray areas of society, questioning the rigid boundaries of right and wrong. Armed with just a Daphli and their raw voices, the actors break the fourth wall to ignite a spark in the audience's mind.
+                A powerful exploration of morality in the modern world. Our street theatre production dives deep into the gray areas of society, questioning the rigid boundaries of right and wrong. Armed with just raw voices, the actors break the fourth wall to ignite a spark in the audience's mind.
               </p>
 
               {/* Achievement Badge */}

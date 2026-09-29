@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
+import { Megaphone, Film, Drama } from "lucide-react";
 
 const events = [
   {
@@ -11,6 +12,7 @@ const events = [
     date: "8th October, 5:00 PM",
     color: "from-crimson-600 to-crimson-900",
     shadow: "shadow-crimson-500/30",
+    icon: Megaphone,
   },
   {
     id: "filmy-night",
@@ -18,19 +20,21 @@ const events = [
     title: "Filmy Night",
     category: "Got Talent & Cosplay",
     desc: "Step into the spotlight. Lights, Camera, Jazbaat.",
-    date: "8th October, 6:00 PM | Reg by 5th Oct",
+    date: "8th October, 6:00 PM | Reg by 3rd Oct",
     color: "from-gold-400 to-gold-700",
     shadow: "shadow-gold-500/30",
+    icon: Film,
   },
   {
     id: "monoact",
     route: "/events/monoact",
-    title: "The Soliloquy Stage",
+    title: "Antarang",
     category: "Monoact Competition",
     desc: "One Actor. One Stage. Infinite Emotions.",
-    date: "9th October, 10:00 AM | Reg by 5th Oct",
-    color: "from-gray-500 to-obsidian-800",
-    shadow: "shadow-white/20",
+    date: "9th October, 10:00 AM | Reg by 3rd Oct",
+    color: "from-blue-600 to-blue-900",
+    shadow: "shadow-blue-500/30",
+    icon: Drama,
   }
 ];
 
@@ -58,25 +62,30 @@ const ShowcaseCards = () => {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               onClick={() => navigate(event.route)}
-              className={`relative group cursor-pointer h-96 rounded-2xl overflow-hidden glass-card transition-all duration-500 hover:scale-105 hover:z-20 hover:shadow-2xl ${event.shadow}`}
+              className={`relative group cursor-pointer h-80 rounded-2xl overflow-hidden glass-card transition-all duration-500 hover:scale-105 hover:z-20 hover:shadow-2xl ${event.shadow}`}
             >
               {/* Card Background Gradient */}
               <div className={`absolute inset-0 bg-gradient-to-br ${event.color} opacity-20 group-hover:opacity-40 transition-opacity duration-500 mix-blend-overlay`} />
-              
+
               {/* Content */}
-              <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-end">
-                <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              <div className="absolute inset-0 p-6 md:p-8 flex flex-col items-center justify-center text-center z-10">
+                <div className="transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 flex flex-col items-center">
+                  <div className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center backdrop-blur-sm mb-6 group-hover:scale-110 group-hover:border-white/30 group-hover:bg-white/10 transition-all duration-500 shadow-xl">
+                    <event.icon className="w-7 h-7 text-white/70 group-hover:text-white transition-colors duration-500" />
+                  </div>
+                  
                   <span className="text-gold-500 text-xs md:text-sm font-bold tracking-widest uppercase mb-2 block">
                     {event.category}
                   </span>
-                  <h3 className="text-2xl md:text-3xl font-display font-bold text-white mb-3">
+                  <h3 className="text-2xl md:text-3xl font-display font-bold text-white mb-4">
                     {event.title}
                   </h3>
-                  <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
-                    <p className="text-gray-300 font-light mb-2">
+                  
+                  <div className="h-0 opacity-0 group-hover:h-auto group-hover:opacity-100 transition-all duration-500 overflow-hidden">
+                    <p className="text-gray-300 font-light mb-4 text-sm md:text-base px-2">
                       {event.desc}
                     </p>
-                    <span className="text-xs font-bold uppercase tracking-widest text-gold-400">
+                    <span className="inline-block bg-white/10 backdrop-blur-md border border-white/10 rounded-full px-4 py-2 text-[10px] md:text-xs font-bold uppercase tracking-widest text-gold-400">
                       {event.date}
                     </span>
                   </div>

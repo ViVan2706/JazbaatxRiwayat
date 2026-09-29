@@ -45,9 +45,15 @@ const Navbar = () => {
             <Clapperboard className="w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 text-gold-500 group-hover:text-gold-400 transition-colors" />
             <div className="absolute inset-0 bg-gold-500/20 blur-lg rounded-full group-hover:bg-gold-500/40 transition-colors" />
           </div>
-          <span className="font-display font-bold text-sm sm:text-base md:text-xl tracking-wider text-white whitespace-nowrap overflow-hidden text-ellipsis">
-            RIWAYAT <span className="text-gold-500 mx-0.5 md:mx-1">×</span> JAZBAAT
-          </span>
+          <div className="flex items-center">
+            <div className="flex flex-col items-center">
+              <span className="font-display font-bold text-sm sm:text-base md:text-xl tracking-wider text-white leading-none">RIWAYAT</span>
+              <span className="text-[6px] sm:text-[8px] md:text-[9px] text-gray-400 font-light tracking-[0.15em] leading-none mt-1 w-full text-center whitespace-nowrap">THE SANSKRITI OF</span>
+              <span className="text-[6px] sm:text-[8px] md:text-[9px] text-gray-400 font-light tracking-[0.15em] leading-none mt-0.5 w-full text-center whitespace-nowrap">IIITDMJ</span>
+            </div>
+            <span className="text-gold-500 mx-1.5 md:mx-2 font-display font-bold text-sm sm:text-base md:text-xl">×</span>
+            <span className="font-display font-bold text-sm sm:text-base md:text-xl tracking-wider text-white leading-none">JAZBAAT</span>
+          </div>
         </Link>
 
         {/* Desktop Links */}
