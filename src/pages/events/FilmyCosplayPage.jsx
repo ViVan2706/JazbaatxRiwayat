@@ -106,7 +106,7 @@ const FilmyCosplayPage = () => {
           >
             <div className="inline-flex items-center gap-4 px-6 py-3 md:px-8 md:py-4 rounded-2xl bg-gradient-to-r from-yellow-500/20 to-gold-600/20 border-2 border-gold-400 shadow-[0_0_40px_rgba(234,179,8,0.4)] w-fit">
               <Trophy className="w-8 h-8 md:w-10 md:h-10 text-gold-400" />
-              <span className="text-gold-200 font-black tracking-widest uppercase text-xl md:text-3xl drop-shadow-md">Prizes Worth ₹2K</span>
+              <span className="text-gold-200 font-black tracking-widest uppercase text-xl md:text-3xl drop-shadow-md">Prizes Worth 2k-4k</span>
             </div>
           </motion.div>
 

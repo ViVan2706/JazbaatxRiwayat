@@ -58,7 +58,7 @@ const RegistrationPage = () => {
                 </div>
                 <div className="flex items-center gap-3 text-pink-300 text-sm md:text-base font-bold uppercase tracking-wide">
                   <Trophy className="w-5 h-5 text-pink-400" />
-                  <span>Prizes Worth ₹2K</span>
+                  <span>Prizes Worth 2k-4k</span>
                 </div>
                 <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 py-1.5 rounded-md text-xs md:text-sm border border-crimson-500/50">
                   <AlertCircle className="w-4 h-4" />
@@ -106,7 +106,7 @@ const RegistrationPage = () => {
                 </div>
                 <div className="flex items-center gap-3 text-yellow-300 text-sm md:text-base font-bold uppercase tracking-wide">
                   <Trophy className="w-5 h-5 text-yellow-400" />
-                  <span>Prizes Worth ₹2K</span>
+                  <span>Prizes Worth 2k-4k</span>
                 </div>
                 <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 py-1.5 rounded-md text-xs md:text-sm border border-crimson-500/50">
                   <AlertCircle className="w-4 h-4" />
@@ -168,7 +168,7 @@ const RegistrationPage = () => {
               </div>
               <div className="flex items-center gap-4 text-blue-300 text-base md:text-lg font-bold uppercase tracking-wide">
                 <Trophy className="w-5 h-5 md:w-6 md:h-6 text-blue-400" />
-                <span>Prizes Worth ₹5K</span>
+                <span>Prizes Worth 6k-8k</span>
               </div>
               <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 md:px-4 py-1.5 md:py-2 rounded-md text-xs md:text-sm border border-crimson-500/50">
                 <AlertCircle className="w-4 h-4 md:w-5 md:h-5" />

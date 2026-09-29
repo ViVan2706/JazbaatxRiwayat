@@ -121,8 +121,8 @@ const Hero = () => {
           <div className="inline-flex items-center gap-3 px-6 py-3 md:px-8 md:py-4 rounded-2xl bg-gradient-to-r from-pink-500/10 to-fuchsia-600/10 border-2 border-fuchsia-500/50 shadow-[0_0_30px_rgba(217,70,239,0.3)] w-fit">
             <Banknote className="w-8 h-8 md:w-10 md:h-10 text-fuchsia-400" />
             <h2 className="text-2xl md:text-4xl font-display font-black uppercase tracking-tighter drop-shadow-md flex items-center gap-2 md:gap-3">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-fuchsia-400">Prizes Worth</span>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-gold-400 drop-shadow-[0_0_15px_rgba(250,204,21,0.6)]">₹9K</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-fuchsia-400">Prizes Worth Upto</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-gold-400 drop-shadow-[0_0_15px_rgba(250,204,21,0.6)]">15K</span>
             </h2>
           </div>
         </motion.div>
