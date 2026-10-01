@@ -231,11 +231,11 @@ const Monoact = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.7 }}
-            className="w-full mt-2 mb-10 p-4 rounded-xl bg-crimson-900/40 border border-crimson-500/50 flex items-start gap-3 shadow-[0_0_15px_rgba(225,29,72,0.15)]"
+            className="w-full mt-2 mb-10 p-4 rounded-xl bg-blue-900/40 border border-blue-500/50 flex items-start gap-3 shadow-[0_0_15px_rgba(59,130,246,0.15)]"
           >
-            <AlertTriangle className="w-5 h-5 text-crimson-400 shrink-0 mt-0.5" />
-            <p className="text-crimson-200 text-sm md:text-base font-bold">
-              For outside IIITDMJ participants, there is a registration fee of ₹100.
+            <Star className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
+            <p className="text-blue-200 text-sm md:text-base font-bold">
+              Outside participants are welcome! No registration fee required.
             </p>
           </motion.div>
 
