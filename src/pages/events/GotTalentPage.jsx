@@ -138,7 +138,7 @@ const GotTalentPage = () => {
               8th October, 6:00 PM
             </p>
             <span className="bg-crimson-900/50 text-crimson-300 px-3 py-1 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase border border-crimson-500/50">
-              Reg. Deadline: 3rd Oct
+              Reg. Deadline: 6th Oct 2026
             </span>
           </motion.div>
 

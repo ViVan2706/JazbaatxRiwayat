@@ -120,7 +120,7 @@ const FilmyCosplayPage = () => {
               8th October, 6:00 PM
             </p>
             <span className="bg-pink-900/60 text-pink-200 px-3 py-1 rounded-full text-[10px] md:text-xs font-bold tracking-widest uppercase border border-pink-500/50">
-              Reg. Deadline: 3rd Oct
+              Reg. Deadline: 6th Oct 2026
             </span>
           </motion.div>
 

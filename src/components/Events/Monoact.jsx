@@ -146,7 +146,7 @@ const Monoact = () => {
               9th October, 10:00 AM
             </p>
             <span className="bg-crimson-900/50 text-crimson-300 px-3 py-1 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase border border-crimson-500/50">
-              Reg. Deadline: 3rd Oct
+              Reg. Deadline: 7th Oct 2026
             </span>
           </motion.div>
 
@@ -235,7 +235,7 @@ const Monoact = () => {
           >
             <Star className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
             <p className="text-blue-200 text-sm md:text-base font-bold">
-              Outside participants are welcome! No registration fee required.
+              Outside participants are welcome! A mandatory Riwayat pass must be bought by external college students to participate.
             </p>
           </motion.div>
 

@@ -62,7 +62,7 @@ const RegistrationPage = () => {
                 </div>
                 <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 py-1.5 rounded-md text-xs md:text-sm border border-crimson-500/50">
                   <AlertCircle className="w-4 h-4" />
-                  <span>Deadline: 3rd October, 11:59 PM</span>
+                  <span>Deadline: 6th October 2026, 11:59 PM</span>
                 </div>
               </div>
 
@@ -110,7 +110,7 @@ const RegistrationPage = () => {
                 </div>
                 <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 py-1.5 rounded-md text-xs md:text-sm border border-crimson-500/50">
                   <AlertCircle className="w-4 h-4" />
-                  <span>Deadline: 3rd October, 11:59 PM</span>
+                  <span>Deadline: 6th October 2026, 11:59 PM</span>
                 </div>
               </div>
 
@@ -172,7 +172,7 @@ const RegistrationPage = () => {
               </div>
               <div className="inline-flex items-center gap-2 bg-crimson-900/50 text-crimson-300 px-3 md:px-4 py-1.5 md:py-2 rounded-md text-xs md:text-sm border border-crimson-500/50">
                 <AlertCircle className="w-4 h-4 md:w-5 md:h-5" />
-                <span className="font-bold">Deadline: 3rd October, 11:59 PM</span>
+                <span className="font-bold">Deadline: 7th October 2026, 11:59 PM</span>
               </div>
             </div>
 
