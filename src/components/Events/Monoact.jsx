@@ -67,28 +67,28 @@ const Monoact = () => {
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Core dark gradient */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/20 via-obsidian-900 to-obsidian-900" />
-        
+
         {/* CSS Curtain Folds */}
-        <div 
-          className="absolute inset-0 opacity-50 mix-blend-multiply" 
+        <div
+          className="absolute inset-0 opacity-50 mix-blend-multiply"
           style={{
             backgroundImage: "repeating-linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 3%, rgba(0,0,0,0.9) 5%, rgba(0,0,0,0.7) 7%, rgba(0,0,0,0) 10%)"
-          }} 
+          }}
         />
-        <div 
-          className="absolute inset-0 opacity-40 mix-blend-overlay" 
+        <div
+          className="absolute inset-0 opacity-40 mix-blend-overlay"
           style={{
             backgroundImage: "repeating-linear-gradient(to right, rgba(96,165,250,0) 0%, rgba(96,165,250,0.4) 3%, rgba(96,165,250,0.6) 5%, rgba(96,165,250,0.4) 7%, rgba(96,165,250,0) 10%)"
-          }} 
+          }}
         />
-        
+
         {/* Theatrical spotlights */}
         <div className="absolute top-0 left-[20%] w-[40rem] h-[60rem] bg-blue-600/10 blur-[120px] -rotate-12 transform origin-top" />
         <div className="absolute top-0 right-[20%] w-[40rem] h-[60rem] bg-indigo-600/10 blur-[120px] rotate-12 transform origin-top" />
-        
+
         {/* Center ambient glow */}
         <div className="absolute top-[40%] left-1/2 -translate-x-1/2 w-full max-w-3xl h-[20rem] bg-blue-500/10 blur-[100px] rounded-[100%]" />
-        
+
         <div className="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-transparent to-transparent" />
       </div>
 
@@ -113,7 +113,7 @@ const Monoact = () => {
             >
               Antarang
             </motion.h1>
-            
+
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -249,8 +249,8 @@ const Monoact = () => {
               target={REGISTRATION_STATUS.isOpen ? "_blank" : "_self"}
               rel="noopener noreferrer"
               className={`inline-flex items-center justify-center gap-3 px-8 py-4 md:px-12 md:py-5 text-sm md:text-base font-bold uppercase tracking-widest rounded-full transition-all ${REGISTRATION_STATUS.isOpen
-                  ? "bg-gradient-to-r from-blue-500 to-blue-700 text-white hover:scale-105 shadow-[0_0_40px_rgba(59,130,246,0.4)]"
-                  : "bg-gray-800 text-gray-500 cursor-not-allowed"
+                ? "bg-gradient-to-r from-blue-500 to-blue-700 text-white hover:scale-105 shadow-[0_0_40px_rgba(59,130,246,0.4)]"
+                : "bg-gray-800 text-gray-500 cursor-not-allowed"
                 }`}
             >
               {REGISTRATION_STATUS.isOpen ? (
@@ -267,7 +267,7 @@ const Monoact = () => {
           <div className="w-full flex justify-center">
             <MonoactCarousel />
           </div>
-          
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

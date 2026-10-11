@@ -5,6 +5,6 @@ export const FORM_LINKS = {
 };
 
 export const REGISTRATION_STATUS = {
-  isOpen: true, // Master toggle to easily close/open all registrations
+  isOpen: false, // Master toggle to easily close/open all registrations
   message: "Registrations Closed",
 };
